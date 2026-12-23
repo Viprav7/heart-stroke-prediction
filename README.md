@@ -4,12 +4,12 @@ A Machine Learning-powered web application that predicts the likelihood of heart
 
 ## 🌐 Live Demo
 
-**Try the application:** [[Insert your Streamlit deployment URL](https://heart-stroke-prediction-7.streamlit.app/)]
+**Try the application:** [[Link](https://heart-stroke-prediction-7.streamlit.app/)]
 
 ## 📸 Screenshots
 
 ### Application Interface
-![Application Interface](screenshots/homepage.png)
+![Application Interface]("C:\Users\vipra\OneDrive\Pictures\Screenshots 1\Screenshot 2026-12-23 142336.png")
 
 ### Prediction Results
 ![Prediction Results](screenshots/prediction.png)
@@ -109,11 +109,6 @@ The application will open in your browser at:
 ## ⚠️ Disclaimer
 
 This application is developed for educational and demonstration purposes only. Its predictions are not medical diagnoses and should not be used as a substitute for professional medical advice.
-
-## 👨‍💻 Contributors
-
-- **Viprav Gandamwar** — [GitHub](https://github.com/Viprav7)
-- **[Friend's Name]** — [GitHub Profile]
 
 ## ⭐ Support
 
