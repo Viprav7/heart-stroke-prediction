@@ -9,10 +9,10 @@ A Machine Learning-powered web application that predicts the likelihood of heart
 ## 📸 Screenshots
 
 ### Application Interface
-![homepage](homepage.png)
+![Homepage](screenshots/homepage.png)
 
 ### Prediction Results
-![Prediction Results](prediction.png)
+![Prediction Results](screenshots/prediction.png)
 
 > Replace these image paths with your actual screenshots.
 
