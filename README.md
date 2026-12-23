@@ -9,10 +9,10 @@ A Machine Learning-powered web application that predicts the likelihood of heart
 ## 📸 Screenshots
 
 ### Application Interface
-![Application Interface]("C:\Users\vipra\OneDrive\Pictures\Screenshots 1\Screenshot 2026-12-23 142336.png")
+![homepage](homepage.png)
 
 ### Prediction Results
-![Prediction Results](screenshots/prediction.png)
+![Prediction Results](prediction.png)
 
 > Replace these image paths with your actual screenshots.
 
