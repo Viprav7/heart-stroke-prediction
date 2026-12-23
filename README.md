@@ -12,7 +12,7 @@ A Machine Learning-powered web application that predicts the likelihood of heart
 ![Homepage](screenshots/homepage.png)
 
 ### Prediction Results
-![Prediction Results](screenshots/prediction.png)
+![Prediction Results](screenshots/predication.png)
 
 > Replace these image paths with your actual screenshots.
 
